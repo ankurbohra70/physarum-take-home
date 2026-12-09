@@ -1,0 +1,13 @@
+/.local/
+/.venv/
+/.pytest_cache/
+__pycache__/
+*.egg-info/
+*.sqlite*
+*.db
+*.db-*
+.env
+.env.*
+HANDOFF.md
+update-1-understand.md
+*.pdf
